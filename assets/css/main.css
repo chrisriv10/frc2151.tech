@@ -4569,6 +4569,10 @@ text-transform: uppercase;
     filter: invert(1) hue-rotate(180deg);
 }
 
+.sponsor-bar-track .protocase-sponsor-logo {
+    filter: brightness(0) invert(1);
+}
+
 .sponsor-bar-track .baxter-sponsor-logo {
     filter: brightness(0) invert(1);
 }

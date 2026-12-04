@@ -1,5 +1,22 @@
 [
   {
+    "id": "protocase-supports-team-2151",
+    "title": "Protocase Supports Team 2151",
+    "slug": "protocase-supports-team-2151",
+    "author": "Monty Pythons",
+    "category": "Sponsor News",
+    "excerpt": "We are grateful to Protocase for supporting our team’s engineering and manufacturing work!",
+    "coverImageUrl": "assets/css/images/protocase-logo.png",
+    "coverImageAlt": "Protocase logo",
+    "coverImageFit": "contain",
+    "coverImagePath": null,
+    "bodyMarkdown": "We are grateful to Protocase for supporting FRC Team 2151, the Monty Pythons!\n\nProtocase's Student Sponsorship Program provides manufacturing credit to help our team create custom components for our 2027 competition robot. This support will help us put our engineering ideas into practice as we prepare for the season ahead.\n\nThank you, Protocase, for supporting our team's engineering and manufacturing efforts!",
+    "status": "published",
+    "publishedAt": "2026-12-04T12:00:00-06:00",
+    "createdAt": "2026-12-04T12:00:00-06:00",
+    "updatedAt": "2026-12-04T12:00:00-06:00"
+  },
+  {
     "id": "msoe-supports-team-2151",
     "title": "Milwaukee School of Engineering Supports Team 2151",
     "slug": "msoe-supports-team-2151",
