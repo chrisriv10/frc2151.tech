@@ -1,5 +1,22 @@
 [
   {
+    "id": "msoe-supports-team-2151",
+    "title": "Milwaukee School of Engineering Supports Team 2151",
+    "slug": "msoe-supports-team-2151",
+    "author": "Monty Pythons",
+    "category": "Sponsor News",
+    "excerpt": "We are grateful to Milwaukee School of Engineering for supporting FRC Team 2151!",
+    "coverImageUrl": "assets/css/images/msoe-logo.svg",
+    "coverImageAlt": "Milwaukee School of Engineering logo",
+    "coverImageFit": "contain",
+    "coverImagePath": null,
+    "bodyMarkdown": "We are grateful to welcome Milwaukee School of Engineering as a supporter of FRC Team 2151, the Monty Pythons!\n\nTheir support helps us continue our robotics work, develop our skills, and prepare for the season ahead. We appreciate MSOE's commitment to our team and hands-on learning.\n\nThank you, Milwaukee School of Engineering, for supporting Team 2151 and helping us keep building!",
+    "status": "published",
+    "publishedAt": "2026-12-03T12:00:00-06:00",
+    "createdAt": "2026-12-03T12:00:00-06:00",
+    "updatedAt": "2026-12-03T12:00:00-06:00"
+  },
+  {
     "id": "fastenal-joins-team-2151-as-a-sponsor",
     "title": "Fastenal Joins Team 2151 as a Sponsor",
     "slug": "fastenal-joins-team-2151-as-a-sponsor",
